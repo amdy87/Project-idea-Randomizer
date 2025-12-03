@@ -1,0 +1,86 @@
+Name,Difficulty,Type
+desktop music player,easy,files
+Reddit bot,easy,Automation
+Blog,easy,web dev
+calculator,easy,UI
+quiz app,easy,systems
+rock paper scissors,easy,web dev
+note app,easy,web dev
+stopwatch app,easy,web dev
+tic tac toe game,easy,web dev
+meme generator,easy,web dev
+to-do list app,easy,web dev
+typing speed test,easy,web dev
+maze generator, medium, algorithm
+Grocery Store Management system,medium,Systems
+Sports data analytics,medium,Data science
+Sales insights,medium,Data science
+inspiring twitter bot,medium,automation
+QR code reader,medium,web dev
+weather app,medium,web dev
+ecommerce website,medium,web dev
+landing page,medium,web dev
+sudoku solver, medium, algorithm
+password generator,medium,automation
+link shortener,medium, web dev
+portfolio,medium,web dev
+drawing app,medium,web dev
+movie app,medium, web dev
+chat app, medium, web dev
+survey app,medium, web dev
+e-book site,medium, web dev
+file sharing app,medium,web dev
+parallax website,medium,web dev
+tracker app,medium,web dev
+memory app,medium,web dev
+chess game,medium,games
+random user api,medium,web dev
+web scraper,medium,web dev
+expense tracker,medium,data science
+chatbot,medium,automation
+desktop file sorter,medium, automation
+2d game,medium,game
+compiler,medium,systems
+text-based game,medium,game
+mandelbrot set,medium,math
+julia sets,medium,math
+ai flappy bird,medium,ai
+movie database UI,medium,UI
+sudoku solver, medium, algorithm
+Tetris,medium,game
+video player,medium,systems
+adblocker,medium,web dev
+recommender system,medium,data science
+automated recipe bot,medium,automation
+Medical data extraction,hard,data science
+Image classification,hard,machine learning
+food order website,hard, systems
+twitter clone,hard, web dev
+instagram clone,hard,web dev
+whatsapp clone,hard, web dev
+netflix clone,hard, web dev
+job search app,hard, web dev
+pinterest clone,hard, web dev
+dating app,hard,web dev
+giphy clone,hard,web dev
+user activity tracker,hard, web dev
+stock-trading app,hard,web dev
+code editor,hard,systems
+Resume builder software,hard,systems
+stack overflow clone(Q&A site),hard,web dev
+price comparison website,hard,web dev
+amazon clone,hard,web dev
+tournamet simulator,hard,systems
+mini os,hard,os
+spreadsheet,hard,systems
+video game console emulator,hard,systems
+3d renderer,hard,math
+black-hole simulator,hard,math
+gan,hard,ai
+social media dashboard,hard,web dev
+Git,hard,systems
+search engine,hard,systems
+web server,hard,web dev
+web browser,hard,web dev
+game engine,hard,game
+spell checker,hard,systems
